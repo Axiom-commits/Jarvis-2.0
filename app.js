@@ -6,7 +6,7 @@
   // JARVIS 2.0 - MAIN INTELLIGENCE CLIENT
   // =====================================
 
-  const API_URL = "/api/chat";
+  const API_URL = "https://jarvis-2.hmy38702.workers.dev/api/chat";
 
   const $ = (id) => document.getElementById(id);
 
