@@ -1,1 +1,111 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030914">
+  <title>JARVIS | Personal AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">◈</span>
+      <div>
+        <h2>J.A.R.V.I.S</h2>
+        <small>PERSONAL INTELLIGENCE SYSTEM</small>
+      </div>
+    </div>
+    <div class="status">
+      <span class="status-dot"></span>
+      <span id="systemStatus">INITIALIZING</span>
+    </div>
+  </header>
+
+  <main class="dashboard">
+
+    <section class="hero">
+      <p class="eyebrow">ARTIFICIAL INTELLIGENCE</p>
+      <h1>At your service.</h1>
+      <p class="subtitle">Your personal intelligent assistant.</p>
+
+      <div class="core-container" id="core">
+        <div class="core-ring ring-one"></div>
+        <div class="core-ring ring-two"></div>
+        <div class="core-ring ring-three"></div>
+        <div class="core-glow"></div>
+        <div class="core-center">
+          <span>J</span>
+        </div>
+        <div class="core-label">JARVIS CORE</div>
+      </div>
+
+      <p id="listenStatus">SYSTEM STANDBY</p>
+      <p class="instruction">Speak to me or enter a command.</p>
+    </section>
+
+    <section class="system-panel">
+      <div class="panel-heading">
+        <h3>SYSTEM OVERVIEW</h3>
+        <span class="live-label">LIVE</span>
+      </div>
+
+      <div class="system-grid">
+        <div class="system-card">
+          <span>AI BRAIN</span>
+          <strong id="aiStatus">READY</strong>
+        </div>
+        <div class="system-card">
+          <span>VOICE</span>
+          <strong id="voiceStatus">STANDBY</strong>
+        </div>
+        <div class="system-card">
+          <span>MEMORY</span>
+          <strong id="memoryStatus">ONLINE</strong>
+        </div>
+        <div class="system-card">
+          <span>SECURITY</span>
+          <strong>ACTIVE</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="chat-panel">
+      <div class="chat-heading">
+        <h3>CONVERSATION</h3>
+        <span>PRIVATE CHANNEL</span>
+      </div>
+
+      <div id="messages" class="messages">
+        <div class="message jarvis-message">
+          <strong>JARVIS</strong>
+          <p>Good day. I am JARVIS, your personal AI assistant. How may I assist you?</p>
+        </div>
+      </div>
+
+      <div class="input-area">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Give JARVIS a command..."
+          autocomplete="off"
+        >
+        <button id="micButton" type="button" aria-label="Voice input">🎙</button>
+        <button id="sendButton" type="button">SEND</button>
+      </div>
+
+      <p id="voiceSupport">VOICE SYSTEM INITIALIZING</p>
+    </section>
+
+  </main>
+
+  <footer>
+    JARVIS INTELLIGENCE SYSTEM · VERSION 2.0
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
